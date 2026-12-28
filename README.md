@@ -7,6 +7,6 @@ Interested in backend development, software design and relational databases.
 **Databases:** MySQL, PostgreSQL  
 **Practices:** OOP, UML, testing, Git
 
-I enjoy working in a team, and I'm happy to travel or relocate for work and projects.
+I enjoy working in a team, and I'm happy to travel for work and projects.
 
 Open to junior software roles, on-site, hybrid or remote.
